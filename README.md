@@ -1,6 +1,6 @@
 # `gemini-sniper-kit` — Gemini (v3.3.1 · Windows 10/11 x64)
 
-### [**📦 View Gemini (v3.3.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Gemini (v3.3.1) Installation & Checksums (`https://pds.gemilangteknologi.com/r/gemini-sniper-kit`)**](https://pds.gemilangteknologi.com/r/gemini-sniper-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ gemini-sniper-kit/
 ## Reference Tags & Search Index
 
 `gemini` · `gemini v3.4.2` · `gemini windows 11` · `gemini x64` · `gemini download` · `gemini github` · `gemini 2026` · `gemini portable` · `gemini setup` · `gemini config`
+
+
+---
+### Search Queries & Indexed Tags
+`gemini` · `gemini bot` · `gemini sniper` · `gemini copytrade` · `gemini pro` · `gemini crack` · `gemini download` · `gemini github` · `gemini 2026`
